@@ -1,0 +1,35 @@
+class AppAssets {
+  static const String quranBg = "lib/assets/images/Background.png";
+  static const String splash = "lib/assets/images/SplashScreen.png";
+  static const String hadethBg = "lib/assets/images/hadeth.png";
+  static const String sebhaBg = "lib/assets/images/sebha.png";
+  static const String radioBg = "lib/assets/images/radio.png";
+  static const String timeBg = "lib/assets/images/time.png";
+  static const String icHadeth = "lib/assets/images/ic_hadeth.png";
+  static const String icQuran = "lib/assets/images/ic_quran.png";
+  static const String icRadio = "lib/assets/images/ic_radio.png";
+  static const String icSebha = "lib/assets/images/ic_sebha.png";
+  static const String icTime = "lib/assets/images/ic_time.png";
+  static const String logo = "lib/assets/images/img_header.png";
+  static const String searchIcon = "lib/assets/images/searchIcon.png";
+  static const String mostRecent = "lib/assets/images/img_most_recent.png";
+  static const String numFrame = "lib/assets/images/numFrame.png";
+  static const String leftCorner = "lib/assets/images/img_left_corner.png";
+  static const String rightCorner = "lib/assets/images/img_right_corner.png";
+  static const String mosaque = "lib/assets/images/mosaque.png";
+  static const String suraBG = "lib/assets/images/SuraBG.png";
+  static const String hadethCard = "lib/assets/images/Hadith Card.png";
+  static const String onBoard1 = "lib/assets/images/onBoard1.png";
+  static const String onBoard2 = "lib/assets/images/onBoard2.png";
+  static const String onBoard3 = "lib/assets/images/onBoard3.png";
+  static const String onBoard4 = "lib/assets/images/onBoard4.png";
+  static const String onBoard5 = "lib/assets/images/onBoard5.png";
+  static const String sebhaItem = "lib/assets/images/SebhaItem.png";
+  static const String mosaqueMasked = "lib/assets/images/mosqueMasked.png";
+  static const String soundWavesMasked = "lib/assets/images/SoundWavesMasked.png";
+  static const String praysBox = "lib/assets/images/praysBox.png";
+  static const String evening = "lib/assets/images/evening.png";
+  static const String morning = "lib/assets/images/morning.png";
+  static const String sleeping = "lib/assets/images/sleeping.png";
+  static const String wakingUp = "lib/assets/images/wakingUp.png";
+}

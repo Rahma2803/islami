@@ -1,0 +1,197 @@
+name: islami
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: 2.4.6
+  carousel_slider: ^5.1.1
+  shared_preferences_android: ^2.4.13
+  shared_preferences: ^2.5.3
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  
+  assets:
+    - lib/assets/images/SplashScreen.png
+    - lib/assets/images/SplashScreen@2x.png
+    - lib/assets/images/SplashScreen@3x.png
+    - lib/assets/images/morning.png
+    - lib/assets/images/morning@2x.png
+    - lib/assets/images/morning@3x.png
+    - lib/assets/images/evening.png
+    - lib/assets/images/evening@2x.png
+    - lib/assets/images/evening@3x.png
+    - lib/assets/images/sleeping.png
+    - lib/assets/images/sleeping@2x.png
+    - lib/assets/images/sleeping@3x.png
+    - lib/assets/images/wakingUp.png
+    - lib/assets/images/wakingUp@2x.png
+    - lib/assets/images/wakingUp@3x.png
+    - lib/assets/images/Background.png
+    - lib/assets/images/2.0x/Background@2x.png
+    - lib/assets/images/3.0x/Background@3x.png
+    - lib/assets/images/praysBox.png
+    - lib/assets/images/2.0x/praysBox@2x.png
+    - lib/assets/images/3.0x/praysBox@3x.png
+    - lib/assets/images/img_header.png
+    - lib/assets/images/2.0x/img_header@2x.png
+    - lib/assets/images/3.0x/img_header@3x.png
+    - lib/assets/images/hadeth.png
+    - lib/assets/images/2.0x/hadeth@2x.png
+    - lib/assets/images/3.0x/hadeth@3x.png
+    - lib/assets/images/sebha.png
+    - lib/assets/images/2.0x/sebha@2x.png
+    - lib/assets/images/3.0x/sebha@3x.png
+    - lib/assets/images/SebhaItem.png
+    - lib/assets/images/2.0x/SebhaItem@2x.png
+    - lib/assets/images/3.0x/SebhaItem@3x.png
+    - lib/assets/images/radio.png
+    - lib/assets/images/2.0x/radio@2x.png
+    - lib/assets/images/3.0x/radio@3x.png
+    - lib/assets/images/time.png
+    - lib/assets/images/2.0x/time@2x.png
+    - lib/assets/images/3.0x/time@3x.png
+    - lib/assets/images/ic_hadeth.png
+    - lib/assets/images/2.0x/ic_hadeth@2x.png
+    - lib/assets/images/3.0x/ic_hadeth@3x.png
+    - lib/assets/images/ic_quran.png
+    - lib/assets/images/2.0x/ic_quran@2x.png
+    - lib/assets/images/3.0x/ic_quran@3x.png
+    - lib/assets/images/ic_radio.png
+    - lib/assets/images/2.0x/ic_radio@2x.png
+    - lib/assets/images/3.0x/ic_radio@3x.png
+    - lib/assets/images/ic_sebha.png
+    - lib/assets/images/2.0x/ic_sebha@2x.png
+    - lib/assets/images/3.0x/ic_sebha@3x.png
+    - lib/assets/images/ic_time.png
+    - lib/assets/images/2.0x/ic_time@2x.png
+    - lib/assets/images/3.0x/ic_time@3x.png
+    - lib/assets/images/searchIcon.png
+    - lib/assets/images/2.0x/searchIcon@2x.png
+    - lib/assets/images/3.0x/searchIcon@3x.png
+    - lib/assets/images/img_most_recent.png
+    - lib/assets/images/2.0x/img_most_recent@2x.png
+    - lib/assets/images/3.0x/img_most_recent@3x.png
+    - lib/assets/images/numFrame.png
+    - lib/assets/images/2.0x/numFrame@2x.png
+    - lib/assets/images/3.0x/numFrame@3x.png
+    - lib/assets/images/img_left_corner.png
+    - lib/assets/images/2.0x/img_left_corner@2x.png
+    - lib/assets/images/3.0x/img_left_corner@3x.png
+    - lib/assets/images/img_right_corner.png
+    - lib/assets/images/2.0x/img_right_corner@2x.png
+    - lib/assets/images/3.0x/img_right_corner@3x.png
+    - lib/assets/images/mosaque.png
+    - lib/assets/images/2.0x/mosaque@2x.png
+    - lib/assets/images/3.0x/mosaque@3x.png
+    - lib/assets/images/mosqueMasked.png
+    - lib/assets/images/2.0x/mosqueMasked@2x.png
+    - lib/assets/images/3.0x/mosqueMasked@3x.png
+    - lib/assets/images/SoundWavesMasked.png
+    - lib/assets/images/2.0x/SoundWavesMasked@2x.png
+    - lib/assets/images/3.0x/SoundWavesMasked@3x.png
+    - lib/assets/images/SuraBG.png
+    - lib/assets/images/2.0x/SuraBG@2x.png
+    - lib/assets/images/3.0x/SuraBG@3x.png
+    - lib/assets/images/Hadith Card.png
+    - lib/assets/images/2.0x/Hadith Card@2x.png
+    - lib/assets/images/3.0x/Hadith Card@3x.png
+    - lib/assets/images/onBoard1.png
+    - lib/assets/images/2.0x/onBoard1@2x.png
+    - lib/assets/images/3.0x/onBoard1@3x.png
+    - lib/assets/images/onBoard2.png
+    - lib/assets/images/2.0x/onBoard2@2x.png
+    - lib/assets/images/3.0x/onBoard2@3x.png
+    - lib/assets/images/onBoard3.png
+    - lib/assets/images/2.0x/onBoard3@2x.png
+    - lib/assets/images/3.0x/onBoard3@3x.png
+    - lib/assets/images/onBoard4.png
+    - lib/assets/images/2.0x/onBoard4@2x.png
+    - lib/assets/images/3.0x/onBoard4@3x.png
+    - lib/assets/images/onBoard5.png
+    - lib/assets/images/2.0x/onBoard5@2x.png
+    - lib/assets/images/3.0x/onBoard5@3x.png
+    - lib/assets/Suras/
+    - lib/assets/Hadeeth/
+    - lib/assets/azkar.json
+flutter_native_splash:
+    color: "#FFFFFF"
+    background_image: lib/assets/images/SplashScreen.png
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
